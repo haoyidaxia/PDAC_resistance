@@ -1,0 +1,9 @@
+Regional plots: each point is a variant; two-sided normal-approximation P values from beta/SE.
+All regional variants are shown. Gray denotes variants not used in the strict shared set.
+Shared sets require matching coordinates, allele pairs and rsID; source data include every plotted row.
+Y axes differ between expression and disease association panels. These are not biological replicates.
+Prior plots: p1=p2=1e-4, sdY=1; all three p12 values and both region windows shown.
+The dashed PP.H4=0.8 line is a descriptive reference, not a hypothesis-test threshold or CI.
+No error bars apply to deterministic posterior calculations; uncertainty across priors is shown explicitly.
+No stochastic subsampling or image manipulation was used.
+PDF and SVG preserve text; PNG preview and TIFF created exclusively in R.

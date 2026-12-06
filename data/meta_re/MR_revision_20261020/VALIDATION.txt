@@ -1,0 +1,8 @@
+PASS: All scripts parse.
+PASS: All 48 cached primary estimates match original b and p values.
+PASS: One-SNP PPL diagnostics are marked non-estimable; BH=0.5312629.
+PASS: Coloc pipeline executes for 500 synthetic variants and three priors.
+PASS: Unverified dense coverage rejected.
+NOT TESTED LIVE: OpenGWAS acquisition in scripts 02, 03, 05 (no JWT in execution session).
+NO REAL PPL COLOCALIZATION RESULT WAS GENERATED.
+Verified local diagnostics: D:/study/bioinformatics/resource/PDAC_resis/data/meta_re/MR_revision_20261020\diagnostics_20261020_124654_904052fa7326

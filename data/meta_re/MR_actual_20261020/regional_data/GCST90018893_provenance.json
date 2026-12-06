@@ -1,0 +1,26 @@
+{
+  "id": "GCST90018893",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90018001-GCST90019000/GCST90018893/harmonised/GCST90018893.h.tsv.gz",
+  "region": [
+    "16",
+    3800000,
+    6100000
+  ],
+  "build": "GRCh38",
+  "rows": 26257,
+  "index": {
+    "format": 0,
+    "col_seq": 1,
+    "col_beg": 2,
+    "col_end": 2,
+    "meta": 78,
+    "skip": 1
+  },
+  "compressed_ranges": [
+    [
+      549747962,
+      550563903
+    ]
+  ],
+  "no_pvalue_filter": true
+}

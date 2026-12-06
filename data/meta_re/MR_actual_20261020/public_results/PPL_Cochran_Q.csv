@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+eqtl-a-ENSG00000118898,ebi-a-GCST90018893,GCST90018893,PPL,Inverse variance weighted,0.0102957798741267,1,0.919178861523496

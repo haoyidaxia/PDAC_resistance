@@ -1,0 +1,11 @@
+{
+  "archive": "D:\\study\\bioinformatics\\resource\\PDAC_resis\\data\\meta_re\\MR_actual_20261020\\downloads\\cis-eQTL-SMR_20191212.tar.gz",
+  "probe_index_zero_based": 14117,
+  "probe": "16\tENSG00000118898\t0\t4971625\tENSG00000118898\tN",
+  "snp_records": 9769,
+  "format": 3,
+  "all_cis_associations_no_p_filter": true,
+  "source": "https://www.eqtlgen.org/cis-eqtls.html",
+  "effect_scale": "standardized beta reconstructed from Z, AF, and per-association N by eQTLGen",
+  "besd_gzip_crc_verified": true
+}

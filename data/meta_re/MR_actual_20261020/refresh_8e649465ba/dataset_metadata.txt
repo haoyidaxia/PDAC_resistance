@@ -1,0 +1,24 @@
+Rows: 5
+Columns: 22
+$ id          <chr> "eqtl-a-ENSG00000118898", "bbj-a-140", "ebi-a-GCST90018673~
+$ trait       <chr> "ENSG00000118898", "Pancreatic cancer", "Pancreatic cancer~
+$ build       <chr> "HG19/GRCh37", "HG19/GRCh37", "HG19/GRCh37", "HG19/GRCh37"~
+$ group_name  <chr> "public", "public", "public", "public", "public"
+$ category    <chr> "NA", "Binary", "NA", "NA", "Disease"
+$ subcategory <chr> "NA", "NA", "NA", "NA", "Cancer"
+$ population  <chr> "European", "East Asian", "East Asian", "European", "Europ~
+$ sex         <chr> "Males and Females", "Males and Females", "NA", "NA", "Mal~
+$ author      <chr> "Vosa U", "Ishigaki K", "Sakaue S", "Sakaue S", "Amundadot~
+$ nsnp        <int> 22529, 8885075, 12452059, 24195229, 521863
+$ sample_size <int> 30935, 196187, 159700, 476245, 3835
+$ year        <int> 2018, 2019, 2021, 2021, 2009
+$ ontology    <lgl> NA, NA, NA, NA, NA
+$ unit        <chr> "NA", "NA", NA, NA, "log odds"
+$ consortium  <chr> "NA", "NA", "NA", "NA", "PanScan1"
+$ mr          <int> 1, 1, 1, 1, 1
+$ priority    <int> 0, 0, NA, NA, 1
+$ note        <chr> "NA", "NA", "", "", NA
+$ ncase       <int> NA, 442, 499, 1196, 1896
+$ ncontrol    <int> NA, 195745, 159201, 475049, 1939
+$ pmid        <int> NA, NA, 34594039, 34594039, 19648918
+$ is_nc       <int> NA, NA, NA, NA, 1

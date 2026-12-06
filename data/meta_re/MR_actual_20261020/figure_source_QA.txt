@@ -1,0 +1,34 @@
+Nature Figure Static Preflight
+source: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\plot_PPL_results.R
+backend: r
+
+[WARN] SOURCE-SYNTAX: Basic R delimiter check passed; run Rscript parse() when R is available
+[PASS] FONT-FAMILY: A publication-safe sans-serif family is configured
+  - Arial
+[PASS] FONT-SIZE: All detected text sizes are at least 5 pt (minimum 8 pt)
+[PASS] FONT-GLYPH-FLOOR: Python mathtext superscript scaling is not applicable
+[WARN] LEGEND-LABEL-CASE: Literal legend labels should start with display-style capitalization while preserving canonical model names
+  - 1e-6
+  - 1e-5
+  - 1e-4
+[PASS] COLOR-MAP: No rainbow/jet/hsv color mapping detected
+[PASS] EDITABLE-TEXT: svglite and cairo_pdf editable-text devices are configured
+[PASS] EXPORT-VECTOR: Both SVG and PDF exports are present
+[PASS] EXPORT-RASTER: TIFF raster export is present
+[PASS] RASTER-DPI: A raster export of at least 600 dpi is configured
+  - 600
+[WARN] FINAL-WIDTH: No static final width detected; verify the target journal's current specification
+[PASS] DATA-SAMPLING: No high-confidence row-sampling operation detected
+[PASS] DATA-EXCLUSION: No high-confidence missing-data exclusion detected
+[PASS] DEMO-DATA: No obvious simulated-data generator detected
+[PASS] LOG-GUARD: A logarithmic transform/axis and a positivity or pseudocount guard were both detected
+  - pmax(
+[PASS] INTERP-MONOTONIC: No NumPy interpolation requiring an increasing x-grid detected
+[PASS] UNCERTAINTY-ENCODING: No stochastic aggregate requiring a variability audit was inferred
+[PASS] ROTATION-ANCHOR: Matplotlib rotation anchoring is not applicable
+[PASS] ANNOTATION-WORKAROUND: No Matplotlib annotation workaround audit required
+[PASS] BACKEND-EXCLUSIVE: No obvious cross-backend plotting reference found for r
+
+summary: 17 pass, 3 warn, 0 fail
+verdict: READY FOR VISUAL QA
+note: static preflight does not validate statistics, source-data truth, or rendered appearance

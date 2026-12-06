@@ -1,0 +1,37 @@
+[
+  {
+    "file": "bbj-a-140_regional_associations.pdf",
+    "min_transformed_font_size": 6.4,
+    "n_spans": 150,
+    "all_at_least_5pt": true,
+    "width_mm": 182.73888888888888
+  },
+  {
+    "file": "GCST90018673_regional_associations.pdf",
+    "min_transformed_font_size": 6.4,
+    "n_spans": 153,
+    "all_at_least_5pt": true,
+    "width_mm": 182.73888888888888
+  },
+  {
+    "file": "GCST90018893_regional_associations.pdf",
+    "min_transformed_font_size": 6.4,
+    "n_spans": 153,
+    "all_at_least_5pt": true,
+    "width_mm": 182.73888888888888
+  },
+  {
+    "file": "ieu-a-822_regional_associations.pdf",
+    "min_transformed_font_size": 6.4,
+    "n_spans": 189,
+    "all_at_least_5pt": true,
+    "width_mm": 182.73888888888888
+  },
+  {
+    "file": "PPL_coloc_prior_sensitivity.pdf",
+    "min_transformed_font_size": 6.4,
+    "n_spans": 222,
+    "all_at_least_5pt": true,
+    "width_mm": 182.73888888888888
+  }
+]

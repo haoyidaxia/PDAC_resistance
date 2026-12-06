@@ -1,0 +1,4 @@
+LOCAL DIAGNOSTICS ONLY. No coloc result was computed by this script.
+Cached instruments are not re-clumped and cis annotation is not verified here.
+NA diagnostics indicate non-estimability or failure, never a negative test.
+One cache cannot establish reproducibility across four cohorts.

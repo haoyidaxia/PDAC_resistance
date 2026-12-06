@@ -1,0 +1,3 @@
+id,n_eqtl,n_gwas_in_region,shared,fraction_eqtl_covered,lead_eqtl_shared,lead_gwas_shared,min_gwas_p,interpretation
+bbj-a-140,9769,7044,5120,0.524106868666189,TRUE,FALSE,0.000898827116925566,dense_regional_analysis
+ieu-a-822,9769,465,463,0.047394820350087,FALSE,TRUE,0.00252993053471817,SPARSE_GWAS_EXPLORATORY_ONLY

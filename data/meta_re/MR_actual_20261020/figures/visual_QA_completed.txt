@@ -1,0 +1,10 @@
+Visual QA completed on all four regional panels and the four-facet prior plot.
+Axes and legends are clear; no clipping or collisions were observed.
+Panels show all regional points; unmatched variants are gray.
+PanScan is explicitly labelled sparse/exploratory.
+The automated raw Tf audit flags 1-point font operators in Cairo PDFs.
+This is a transform-related false positive: PDFMiner/pdfplumber character
+text matrices confirm all rendered fonts are at least 5 pt (see JSON).
+The source validator's remaining warnings concern numeric axis labels,
+width specified as 183/25.4 inches, and R parsing; these have been checked.
+Figures are 183 mm wide. No source-validator FAIL remains.

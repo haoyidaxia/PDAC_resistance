@@ -1,0 +1,2672 @@
+[
+  {
+    "path": "api_coloc_results\\bbj-a-140_default.rds",
+    "bytes": 420832,
+    "sha256": "27d0753fc73ce32f9ee37fad67c0ead7b5335478dd32e42819ef3669da2cec0b"
+  },
+  {
+    "path": "api_coloc_results\\bbj-a-140_matched.tsv",
+    "bytes": 917951,
+    "sha256": "a93f12cd9ea1e53efbbfdab1609706fb994034691738b90252e8dff76147c7c1"
+  },
+  {
+    "path": "api_coloc_results\\bbj-a-140_per_variant.tsv",
+    "bytes": 1056836,
+    "sha256": "fb3e5406808df676255dede8849075e160131d4be61dbb51a2003cc8f5555ee1"
+  },
+  {
+    "path": "api_coloc_results\\coverage_QC.csv",
+    "bytes": 319,
+    "sha256": "a4020b24f8ec6560f4e767ec3491071be20ca1b599cb4af141979a747440b4e6"
+  },
+  {
+    "path": "api_coloc_results\\eqtl_source_concordance.tsv",
+    "bytes": 2450850,
+    "sha256": "a8bf2ca301a8c01b4baedbad69dbfba67e9ccf8e005288f15b4792086ed3b16f"
+  },
+  {
+    "path": "api_coloc_results\\eqtl_source_concordance_summary.csv",
+    "bytes": 110,
+    "sha256": "bd76e706ed78ca586dd052747085b608254c88e28742703714970b69be0a467f"
+  },
+  {
+    "path": "api_coloc_results\\ieu-a-822_default.rds",
+    "bytes": 40346,
+    "sha256": "00ed804afe5ceb5ee9f8c89537cdb5e2616b3ae5e6db39703757ebbccf0c7f88"
+  },
+  {
+    "path": "api_coloc_results\\ieu-a-822_matched.tsv",
+    "bytes": 81148,
+    "sha256": "501690067eb6854d6888e4353c4a0bb2e8cd8747e72d6510c938fead1519f5b1"
+  },
+  {
+    "path": "api_coloc_results\\ieu-a-822_per_variant.tsv",
+    "bytes": 95638,
+    "sha256": "ebd72992a23726f221412833b4c117ce0ae626456ac06759f0c0cf1b95820885"
+  },
+  {
+    "path": "api_coloc_results\\PPL_coloc_sensitivity.csv",
+    "bytes": 5186,
+    "sha256": "48183ebdcdbb2fb2a7741a0e94eea34da20f37ed450ce70fe79f91b3485e9e81"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\candidate_gene_family.csv",
+    "bytes": 835,
+    "sha256": "1a4198d4aea7bc75dc3b1c2a82698e82f042365a490ae6aab1e5065d5ec33ea1"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\exposure_master.csv",
+    "bytes": 24371,
+    "sha256": "07f0f5ca01b83c6ce485f805cd27ab199f4449699352fe814e6e95adda11a580"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\all_harmonised_with_QC.csv",
+    "bytes": 41842,
+    "sha256": "fa21227225f381ab4a867d0539ce5b9ba8cd94a74fe4c88330a614491f8f3626"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\diagnostics_all_genes.csv",
+    "bytes": 9986,
+    "sha256": "ecadaef60d2aa4b0d92359542704d745f556a9b7d17ca7fe5af31734f8a4f9de"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 827,
+    "sha256": "35c8a4b99eb9c854e4456ee391b96b660cf9cebd0ab06a68e35bcc7658fd619b"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 667,
+    "sha256": "db92e60b3f6518a6c15e9e4f921d2a9f52359cd7b15785ed0402ad444e53f063"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\PLEKHA6_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "45269773d2f4e6764774389bf9b3ebcee8732f4b9c9dab01d59c3862b9f47699"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "0a4d468ccf10046ea6366878dcca485816461d6220615fd40ee5c513e3788b94"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\primary_all_genes.csv",
+    "bytes": 15998,
+    "sha256": "3acf7027cdbbd2309ac5448db77da70980eeeb27e8652498dc6fae0d6796e3b0"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\sensitivity_estimators.csv",
+    "bytes": 5950,
+    "sha256": "81e319003c380f831a609a7997e330476febd11bd77f5a1329d808ca13c7938b"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\mr_input_res_bbj-a-140\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "diagnostics_20261020_160234_8e6449407563\\PPL_instrument_tracking.csv",
+    "bytes": 806,
+    "sha256": "f3826577656f13caee17b7ce5a7727a636578f515d0fd9db7fa425fe4896db59"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\candidate_gene_family.csv",
+    "bytes": 835,
+    "sha256": "1a4198d4aea7bc75dc3b1c2a82698e82f042365a490ae6aab1e5065d5ec33ea1"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\exposure_master.csv",
+    "bytes": 24371,
+    "sha256": "07f0f5ca01b83c6ce485f805cd27ab199f4449699352fe814e6e95adda11a580"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\all_harmonised_with_QC.csv",
+    "bytes": 41842,
+    "sha256": "fa21227225f381ab4a867d0539ce5b9ba8cd94a74fe4c88330a614491f8f3626"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\diagnostics_all_genes.csv",
+    "bytes": 9986,
+    "sha256": "ecadaef60d2aa4b0d92359542704d745f556a9b7d17ca7fe5af31734f8a4f9de"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 827,
+    "sha256": "35c8a4b99eb9c854e4456ee391b96b660cf9cebd0ab06a68e35bcc7658fd619b"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 667,
+    "sha256": "db92e60b3f6518a6c15e9e4f921d2a9f52359cd7b15785ed0402ad444e53f063"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\PLEKHA6_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "45269773d2f4e6764774389bf9b3ebcee8732f4b9c9dab01d59c3862b9f47699"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "0a4d468ccf10046ea6366878dcca485816461d6220615fd40ee5c513e3788b94"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\primary_all_genes.csv",
+    "bytes": 15998,
+    "sha256": "3acf7027cdbbd2309ac5448db77da70980eeeb27e8652498dc6fae0d6796e3b0"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\sensitivity_estimators.csv",
+    "bytes": 5950,
+    "sha256": "81e319003c380f831a609a7997e330476febd11bd77f5a1329d808ca13c7938b"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\mr_input_res_bbj-a-140\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "diagnostics_20261020_161200_a3b813d01c90\\PPL_instrument_tracking.csv",
+    "bytes": 806,
+    "sha256": "f3826577656f13caee17b7ce5a7727a636578f515d0fd9db7fa425fe4896db59"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\candidate_gene_family.csv",
+    "bytes": 835,
+    "sha256": "1a4198d4aea7bc75dc3b1c2a82698e82f042365a490ae6aab1e5065d5ec33ea1"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\exposure_master.csv",
+    "bytes": 24371,
+    "sha256": "07f0f5ca01b83c6ce485f805cd27ab199f4449699352fe814e6e95adda11a580"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\all_harmonised_with_QC.csv",
+    "bytes": 41842,
+    "sha256": "fa21227225f381ab4a867d0539ce5b9ba8cd94a74fe4c88330a614491f8f3626"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\diagnostics_all_genes.csv",
+    "bytes": 9986,
+    "sha256": "ecadaef60d2aa4b0d92359542704d745f556a9b7d17ca7fe5af31734f8a4f9de"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 827,
+    "sha256": "35c8a4b99eb9c854e4456ee391b96b660cf9cebd0ab06a68e35bcc7658fd619b"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 667,
+    "sha256": "db92e60b3f6518a6c15e9e4f921d2a9f52359cd7b15785ed0402ad444e53f063"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\PLEKHA6_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "45269773d2f4e6764774389bf9b3ebcee8732f4b9c9dab01d59c3862b9f47699"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "0a4d468ccf10046ea6366878dcca485816461d6220615fd40ee5c513e3788b94"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\primary_all_genes.csv",
+    "bytes": 15998,
+    "sha256": "3acf7027cdbbd2309ac5448db77da70980eeeb27e8652498dc6fae0d6796e3b0"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\sensitivity_estimators.csv",
+    "bytes": 5950,
+    "sha256": "81e319003c380f831a609a7997e330476febd11bd77f5a1329d808ca13c7938b"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\mr_input_res_bbj-a-140\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "diagnostics_20261020_161330_8bac78e62e2e\\PPL_instrument_tracking.csv",
+    "bytes": 806,
+    "sha256": "f3826577656f13caee17b7ce5a7727a636578f515d0fd9db7fa425fe4896db59"
+  },
+  {
+    "path": "download_eqtl.py",
+    "bytes": 1732,
+    "sha256": "602f568bebf4ecb8f46c9dc252a9f4b9b1f5eea54333c0a264bc546ec20ec955"
+  },
+  {
+    "path": "downloads\\eqtl_download_progress.json",
+    "bytes": 1794,
+    "sha256": "ae8f3b7913fdd8b10ee6c13a96fa9faacc534c7cd3fd983ef7d4c0b2dd227c66"
+  },
+  {
+    "path": "downloads\\GCST90018673\\metadata.yaml",
+    "bytes": 874,
+    "sha256": "0996e2545203873bcb56a884e69210243f54c69b8c48d61f015a5e8cbca91c80"
+  },
+  {
+    "path": "downloads\\GCST90018893\\metadata.yaml",
+    "bytes": 1000,
+    "sha256": "c57950b6bd82346985e327ed57c6434967856fa8051ffe4556c76e24d913867d"
+  },
+  {
+    "path": "extract_ppl_public.py",
+    "bytes": 2371,
+    "sha256": "6c7e681a367fb274d84f7653addb25a47b57c9c4ff2f1eca2ce62831ddf448d7"
+  },
+  {
+    "path": "fetch_gwas_regions.py",
+    "bytes": 4175,
+    "sha256": "3692346eacfb8c193e3e122e0633c401d45402966dc6e80a680672f62f96c100"
+  },
+  {
+    "path": "figures\\bbj-a-140_regional_source.csv",
+    "bytes": 1201217,
+    "sha256": "7878e9e01effba2aaaeb83ce8240a728e078f1da0f5daff142e6a8f65e0d62a0"
+  },
+  {
+    "path": "figures\\GCST90018673_regional_source.csv",
+    "bytes": 1455902,
+    "sha256": "5df7b478cf537cd9655a3b8e0417e92160a92e8f1d6cfef70d36e2d1244b738e"
+  },
+  {
+    "path": "figures\\GCST90018893_regional_source.csv",
+    "bytes": 2447269,
+    "sha256": "af3700d641e43874b182b333745a58e71517878134832826ffb0914b5341d916"
+  },
+  {
+    "path": "figures\\ieu-a-822_regional_source.csv",
+    "bytes": 690240,
+    "sha256": "8f7ff0dce1392fd44af7a003b91dae99c19b0b360da2b46a24d9b4482e3f38ae"
+  },
+  {
+    "path": "figures\\PDF_font_QA.json",
+    "bytes": 955,
+    "sha256": "10259be4ae4cdb2f5c808ea533405ab0bf80cb1f2a21fdc12137d27a73c2dd9c"
+  },
+  {
+    "path": "figures\\prior_sensitivity_source.csv",
+    "bytes": 3857,
+    "sha256": "6d5b24a6c0d4c9b419c1a6acf5a805090bf61553c2bd9217b80abf3ef4b5e248"
+  },
+  {
+    "path": "finalize_actual.py",
+    "bytes": 3186,
+    "sha256": "68bc304e86e8e6d67dd64041ef1d6a2855241b21aa010ba0fa3d344d95d25eea"
+  },
+  {
+    "path": "map_ppl_coordinates.py",
+    "bytes": 1773,
+    "sha256": "890b7e7bc8a9b2acdc3b448c7d4c8d8a760c4568a6f194edfeb8a3adc3e1bff3"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\all_primary_across_outcomes.csv",
+    "bytes": 57509,
+    "sha256": "9302c5afc19e6e30cbeeba89347a0c3df94fd53384eca1c995fa2ef9f829793d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\all_harmonised_with_QC.csv",
+    "bytes": 38426,
+    "sha256": "8cf81f373738b5baae7b93aeea194d9926212035484dd31867db8aff23abec74"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\diagnostics_all_genes.csv",
+    "bytes": 9566,
+    "sha256": "04845ecece42aa938577be75fcf67161d7e7d4505199f96592a7455521b4f1a0"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "ab522c55ff594c2123647f7a172496e7eb83abaea7cb9d81623d64aa20304775"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "559228b72fcda6c359837b49d4ce5a856cdd8fac56a8af02575f2f1a31e6dae1"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "772a5c79565a1c608862d22600ae5ec438ce5612a3269d94b761116be06b4d90"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\primary_all_genes.csv",
+    "bytes": 15329,
+    "sha256": "2da163177b9d60b28fab5f723d3bea277ca276aca67212ce581b48854a459ea3"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\sensitivity_estimators.csv",
+    "bytes": 5465,
+    "sha256": "7afd5a9f504a09fc7a39d4910778f982a5dcf8a116972449c19ee5b488e2cdcf"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\bbj-a-140\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\all_harmonised_with_QC.csv",
+    "bytes": 43239,
+    "sha256": "4dcba4cced1bcbde584a5d1735c1a247377fbbf54746ac4d4a361fe067cbba35"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\BAIAP2L2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "5895c73d673c69bec7c0b21fc739ba5fbcc1a5d087031f67140b2aa71264b5eb"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\C1GALT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "4bd5b9979349b57259634e72b3d1507bdece7a85b1b73422882370e15a83652a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\CAMK2N1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "a17a288ed2cb01e9d7941662eb4508f34726f5743f60dcce10cd04ea9b98dba6"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\CAPN5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "00e42dc4d2f9c078b66c791a55ebb2ca9eb479cc6488f7d441dc6f868db2f620"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\CDCP1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "fea1694c1dc4fc3489002bb3fd60173c67b403de8463979d491c58a538ea9060"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\CMTM8_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "8a5724723b52c68069ffd44a37ba662a89ba7536ca5ec9ee439fe77cc9d45b75"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\CYSTM1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "367e882803709b5a633ebb8f0fd7cd62a865c20829246dbc2da1e8e598b080a5"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\diagnostics_all_genes.csv",
+    "bytes": 10507,
+    "sha256": "190306346bce79f79dfa24c5ab7e7779bceaae966858ce10692bc009e339ae7f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\GFPT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "dd009c7df84596db891d54d8667f4c46428ada419cb71fa9a261eb8576f6fa4d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\GOLPH3L_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "e2a063e949bb045da097e9db081d4cc3d95c2ce159eed0fd47f8ca6317beffec"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\KDELR2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 823,
+    "sha256": "7dfaa1ff7912daeda64677e78d11bc61e1dc8161c8a6a80a91b6cda8b4c8f175"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\KLF5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 663,
+    "sha256": "fff2474c7e7daa6b0b4ba537040bf98130637ea5f97498819eb45fc4c20d2e0a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\MANSC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 821,
+    "sha256": "fd13689559d35c781605df3e816dff75a9c205c87f1445fd551983508b61a31d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\MUC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "56d348bdb9a24f31f055bb170d38a5ede014daf299256143bc4485482afba2b3"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\PCDH1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 479,
+    "sha256": "6c2fc78066d61cf86f1cc304dc2a75e97c3ad7116d217e96084e1daa942db81f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\PLEKHA5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5776be08e08f1107b20d2bbff07a097210b402e5ab36b91d95b97ef2c981feb7"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\POLR2C_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "0496596f91ab9c682a62cd30a194ed00f9ed881538ff36c5a8d286e0f60b1770"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\PPL_primary.csv",
+    "bytes": 558,
+    "sha256": "d785ff9b80d9d2a78716f5e164bdf28df8573d4f70e2c49f1d921ea9de6cafb2"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\primary_all_genes.csv",
+    "bytes": 16871,
+    "sha256": "ceac3e06295840d2dbfd5c75cb9f6784f25505db67ac5e515f05781ae9b4f0ad"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\RIN1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 674,
+    "sha256": "947ed4a0cf5d16f2c83573e364274ed7847118e4f5de7fbfc6583d0ea42a7b38"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\RIPK4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "72f0e398f9f2f4f210039fa7186bf0e9290ab46a667eeb6aa0a3dafa98ee3ca2"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\S100A10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 811,
+    "sha256": "89094c16c653b865297ee91327f0922b19ccbce68ba74180a5a1833c3f7bb1c5"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\SCCPDH_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "2e8e58bcbcd03d470e3dff69c56176dcf7b5b7385437318a9b3aab1b718f0899"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\sensitivity_estimators.csv",
+    "bytes": 6892,
+    "sha256": "9d7711a12bc20131a765c3f1edcbb4e65bc802b330a4c9a2094e13b74de9d1d2"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\SH3BGRL2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 2369,
+    "sha256": "f3353151f0e649a7952d3943355046abb32680ee75e1f3d5ff682c597432bccf"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\STARD10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "d67b86113db4b5324b9cba8e7a3e8a612efcfad5ab01f72d72abf3e1496d481a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\STX3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "9cf935df1eb97d76a06b841ecca626699f156370f179288fc20be7b305e53378"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\TMC4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2c260281b7b67708e8d66a7ffcd96d8d207da7e85737aca9dc3c112d9d374390"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\TMED3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "d80ef4243898b07ad768cd5f4ea6917513fdd4ac4ed55c03c9caf6852dd3871b"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\TMEM63B_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "1e425ed89806853530d3ddbdb5448ca8a328b757946a15a04e303a670284d504"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018673\\TOB1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "60964304e24149d59a0befbfa87bfdb1ff8e89015b208ada8d6fb6cd65f24e2a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\all_harmonised_with_QC.csv",
+    "bytes": 58011,
+    "sha256": "fe4e8d2e30b2b4ec77afdcdaa66039a69dfb763457f37aebfbb0511253dea889"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\B4GALNT3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "46c675e24d500e0430a0061f09448657556b8b463b7ff8d33aaf7640779d2ddd"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\BAIAP2L2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "3011af5664617b9f08e3bb87ecf130fb5db99a704266d0f0026e093b42020561"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\C1GALT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 836,
+    "sha256": "59d6abde3ff9ad6ef80a036b4affa93df35f25123faa698ac4e409399b6a53d3"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CAMK2N1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 815,
+    "sha256": "57a2a78dc9971c2d74055c05e7e5efae8ecebdf163c49eae2e561b1838ebe607"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CAPN5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "01f5ccb4d7cc0cff83ac82abfd417f4c336423b2fec22c86674fb3ad03057433"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CDC42BPA_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "4e471beff66f64199ab4819a025bbe08aa85ed6cd6b637375d2ad8be7490d6e0"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CDCP1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "3bf631a17cee7cdaa50131c0ed64c198aa9bc1f0d5e5d918b1a6f6ba647b6a84"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CMTM8_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "e8ad86139c5fd0497eac4e3bd0a9ecf159ed8a355fb0033a1ebd5f5c2a26f7eb"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\CYSTM1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "4354aedbedd82b834f2a67b47a625f041c96d11be57817177722e70885367be9"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\diagnostics_all_genes.csv",
+    "bytes": 11713,
+    "sha256": "395c620151ea45294eeadc6a8ed6eead58c107c6768aa1b2c67e20a5cf4af807"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\FOXQ1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "b99f204a117048cfc54aceb3bb57faecce47a4c17047c58d5ca2d04544a9af1d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\GFPT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "b4c60f8653e1b72c7ada7e04e006fdf60e8bffbcd94e937667183579f8f9de88"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\GOLPH3L_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "50eaeb47f6cadf0f1ae647fdd8a1f53822d2fd392af6900e595b2a534ab5e19a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\GSTO2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "610d87927371d34140d80c4a8ce5c678c8f68e013ba5a62372f852b2a9984087"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\KDELR2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1125,
+    "sha256": "adec81e10419f785d41428efe3b6d232b7562cec1087dddb50badddfbc8c7abe"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\KLF5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "e35399a46dc14d043b2f6376c45386b0bc01f83bee1ca16c32e6ba3a61e8cf17"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\LRRC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "c5058cb6bc692ac518bed268e598de0dc19f40882fc7c4997bf12e3894e13f91"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\MANSC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1114,
+    "sha256": "e75237d5e06f0b48e324d64550db1dd2cf3ad4bbbd1633cda8c34754957b7144"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\MUC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 985,
+    "sha256": "50530710f03de3a63cefb7c0ca9fe23f1e0f9d5cddad43f615c8fa2e1e32d888"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\PCDH1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "1af3bf975ff245b4fef18bb74e9ac44d52c2c0d1635c54decd334e03725686a3"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\PLEKHA5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "e41e28af383e7505ced489750e6f966e53e31c0b67352aa76d033395ef49f73f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\PLEKHA6_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "178ec0037f4c7a748fdde24d760f5db797aae3b1205cd9907e5bc8c7b1f2de4d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\POLR2C_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "999b1ff9870b09a2f76c3169674aefb89230a017419ed75557c689af8b521fb5"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\PPL_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 498,
+    "sha256": "887ade187d53b60ffd1b3d7a1b4a2c44486d4a7e2598c0aa7ffda507fe39c2c0"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\PPL_primary.csv",
+    "bytes": 621,
+    "sha256": "50e1c1866e29fc14d610deb757dd8a6cbb5377c12efd176eb54e018c8d32b09a"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\primary_all_genes.csv",
+    "bytes": 18414,
+    "sha256": "e8a1212a77df2993eb2e243e92596840b43d98cbe54986ba6d17f4e32ed942e2"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\RIN1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "dff34ae3e375165729585bd63e254745131028e60ec38c02d8da156c0c54431f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\RIPK4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "8531c1434a80e54cae03ae8354dd992531440aae95652db0bf9cc7d0270a1c04"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\S100A10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 817,
+    "sha256": "d91cef69b3214c938c42210f190138efa205202d36be5c61900f27ffd8ccca14"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\SCCPDH_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 983,
+    "sha256": "d4e5e1608aa76a61b8c5c6a3ebc3a5fc7bf6bafc1cd303fe65a0123a959d711b"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\sensitivity_estimators.csv",
+    "bytes": 11640,
+    "sha256": "e33364fca9b3cfc6449185d2ec48dc77cf0868d8c226f14f64badeb9d21a55b4"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\SH3BGRL2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 2995,
+    "sha256": "d3d6a0181ec86d277a037a88baf172195c77e5757cd4a54e220cdda554cc42f4"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\STARD10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "26e844c7dbd57f1c4163570a4feaa81631302b6c6c79c1bcc68478b266d76cc1"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\STX3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e8e9a53a46948d862f2f23b16d40a49cf36512947851be8c7aa554754b68e441"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\TMC4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 675,
+    "sha256": "0bc5982f0b45af022a19e58d2b50a4fd4e8c2766921e9c9684a313fb4b67b6d7"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\TMED3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 668,
+    "sha256": "12ae544f8eb633637623d2df000d67aa8d9cb132f978f1a4cb04127d0be1493d"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\TMEM63B_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f93ab51d6285b57f1f70694092f339fdf3c95d537c84f9afd7179ad184a3476f"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ebi-a-GCST90018893\\TOB1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 678,
+    "sha256": "7d2cd1aac22a87551034eb2043b1e5b2055c6f645aee75d88f7666d1a5ee57b5"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\all_harmonised_with_QC.csv",
+    "bytes": 8752,
+    "sha256": "ce1151b2537f5013eac4162a54077d369c5e92a392e7497a478dd14891075054"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\diagnostics_all_genes.csv",
+    "bytes": 2577,
+    "sha256": "2c04eddd16e2d0e5cfc6a7930462ca11dff505e8bf169b3ba911ad2c643c4e69"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\PPL_primary.csv",
+    "bytes": 232,
+    "sha256": "2a6bd58de1ae185285517440362a3d6e47e50f871a66b3c671be0a8416eef169"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\primary_all_genes.csv",
+    "bytes": 4694,
+    "sha256": "ccea9023c3124b4bd54012a647a8228222a07db0b8d4d09137ca736342d41e16"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\sensitivity_estimators.csv",
+    "bytes": 618,
+    "sha256": "c6086ad478ad76647cb4a9cc2216e8711e2fdd5268f5f58844fffc403d28e1d1"
+  },
+  {
+    "path": "offline_reproduction_8bac42f1728\\ieu-a-822\\SH3BGRL2_ieu-a-822_leave_one_out.csv",
+    "bytes": 1442,
+    "sha256": "21165bde9533d80912f95e7055d81d7d2558dd3f56945c1aa0ec711ed35d2738"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\all_primary_across_outcomes.csv",
+    "bytes": 57509,
+    "sha256": "9302c5afc19e6e30cbeeba89347a0c3df94fd53384eca1c995fa2ef9f829793d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\all_harmonised_with_QC.csv",
+    "bytes": 38426,
+    "sha256": "8cf81f373738b5baae7b93aeea194d9926212035484dd31867db8aff23abec74"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\diagnostics_all_genes.csv",
+    "bytes": 9566,
+    "sha256": "04845ecece42aa938577be75fcf67161d7e7d4505199f96592a7455521b4f1a0"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "ab522c55ff594c2123647f7a172496e7eb83abaea7cb9d81623d64aa20304775"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "559228b72fcda6c359837b49d4ce5a856cdd8fac56a8af02575f2f1a31e6dae1"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "772a5c79565a1c608862d22600ae5ec438ce5612a3269d94b761116be06b4d90"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\primary_all_genes.csv",
+    "bytes": 15329,
+    "sha256": "2da163177b9d60b28fab5f723d3bea277ca276aca67212ce581b48854a459ea3"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\sensitivity_estimators.csv",
+    "bytes": 5465,
+    "sha256": "7afd5a9f504a09fc7a39d4910778f982a5dcf8a116972449c19ee5b488e2cdcf"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\bbj-a-140\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\all_harmonised_with_QC.csv",
+    "bytes": 43239,
+    "sha256": "4dcba4cced1bcbde584a5d1735c1a247377fbbf54746ac4d4a361fe067cbba35"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\BAIAP2L2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "5895c73d673c69bec7c0b21fc739ba5fbcc1a5d087031f67140b2aa71264b5eb"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\C1GALT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "4bd5b9979349b57259634e72b3d1507bdece7a85b1b73422882370e15a83652a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\CAMK2N1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "a17a288ed2cb01e9d7941662eb4508f34726f5743f60dcce10cd04ea9b98dba6"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\CAPN5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "00e42dc4d2f9c078b66c791a55ebb2ca9eb479cc6488f7d441dc6f868db2f620"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\CDCP1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "fea1694c1dc4fc3489002bb3fd60173c67b403de8463979d491c58a538ea9060"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\CMTM8_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "8a5724723b52c68069ffd44a37ba662a89ba7536ca5ec9ee439fe77cc9d45b75"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\CYSTM1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "367e882803709b5a633ebb8f0fd7cd62a865c20829246dbc2da1e8e598b080a5"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\diagnostics_all_genes.csv",
+    "bytes": 10507,
+    "sha256": "190306346bce79f79dfa24c5ab7e7779bceaae966858ce10692bc009e339ae7f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\GFPT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "dd009c7df84596db891d54d8667f4c46428ada419cb71fa9a261eb8576f6fa4d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\GOLPH3L_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "e2a063e949bb045da097e9db081d4cc3d95c2ce159eed0fd47f8ca6317beffec"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\KDELR2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 823,
+    "sha256": "7dfaa1ff7912daeda64677e78d11bc61e1dc8161c8a6a80a91b6cda8b4c8f175"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\KLF5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 663,
+    "sha256": "fff2474c7e7daa6b0b4ba537040bf98130637ea5f97498819eb45fc4c20d2e0a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\MANSC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 821,
+    "sha256": "fd13689559d35c781605df3e816dff75a9c205c87f1445fd551983508b61a31d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\MUC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "56d348bdb9a24f31f055bb170d38a5ede014daf299256143bc4485482afba2b3"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\PCDH1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 479,
+    "sha256": "6c2fc78066d61cf86f1cc304dc2a75e97c3ad7116d217e96084e1daa942db81f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\PLEKHA5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5776be08e08f1107b20d2bbff07a097210b402e5ab36b91d95b97ef2c981feb7"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\POLR2C_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "0496596f91ab9c682a62cd30a194ed00f9ed881538ff36c5a8d286e0f60b1770"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\PPL_primary.csv",
+    "bytes": 558,
+    "sha256": "d785ff9b80d9d2a78716f5e164bdf28df8573d4f70e2c49f1d921ea9de6cafb2"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\primary_all_genes.csv",
+    "bytes": 16871,
+    "sha256": "ceac3e06295840d2dbfd5c75cb9f6784f25505db67ac5e515f05781ae9b4f0ad"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\RIN1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 674,
+    "sha256": "947ed4a0cf5d16f2c83573e364274ed7847118e4f5de7fbfc6583d0ea42a7b38"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\RIPK4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "72f0e398f9f2f4f210039fa7186bf0e9290ab46a667eeb6aa0a3dafa98ee3ca2"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\S100A10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 811,
+    "sha256": "89094c16c653b865297ee91327f0922b19ccbce68ba74180a5a1833c3f7bb1c5"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\SCCPDH_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "2e8e58bcbcd03d470e3dff69c56176dcf7b5b7385437318a9b3aab1b718f0899"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\sensitivity_estimators.csv",
+    "bytes": 6892,
+    "sha256": "9d7711a12bc20131a765c3f1edcbb4e65bc802b330a4c9a2094e13b74de9d1d2"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\SH3BGRL2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 2369,
+    "sha256": "f3353151f0e649a7952d3943355046abb32680ee75e1f3d5ff682c597432bccf"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\STARD10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "d67b86113db4b5324b9cba8e7a3e8a612efcfad5ab01f72d72abf3e1496d481a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\STX3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "9cf935df1eb97d76a06b841ecca626699f156370f179288fc20be7b305e53378"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\TMC4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2c260281b7b67708e8d66a7ffcd96d8d207da7e85737aca9dc3c112d9d374390"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\TMED3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "d80ef4243898b07ad768cd5f4ea6917513fdd4ac4ed55c03c9caf6852dd3871b"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\TMEM63B_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "1e425ed89806853530d3ddbdb5448ca8a328b757946a15a04e303a670284d504"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018673\\TOB1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "60964304e24149d59a0befbfa87bfdb1ff8e89015b208ada8d6fb6cd65f24e2a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\all_harmonised_with_QC.csv",
+    "bytes": 58011,
+    "sha256": "fe4e8d2e30b2b4ec77afdcdaa66039a69dfb763457f37aebfbb0511253dea889"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\B4GALNT3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "46c675e24d500e0430a0061f09448657556b8b463b7ff8d33aaf7640779d2ddd"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\BAIAP2L2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "3011af5664617b9f08e3bb87ecf130fb5db99a704266d0f0026e093b42020561"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\C1GALT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 836,
+    "sha256": "59d6abde3ff9ad6ef80a036b4affa93df35f25123faa698ac4e409399b6a53d3"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CAMK2N1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 815,
+    "sha256": "57a2a78dc9971c2d74055c05e7e5efae8ecebdf163c49eae2e561b1838ebe607"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CAPN5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "01f5ccb4d7cc0cff83ac82abfd417f4c336423b2fec22c86674fb3ad03057433"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CDC42BPA_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "4e471beff66f64199ab4819a025bbe08aa85ed6cd6b637375d2ad8be7490d6e0"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CDCP1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "3bf631a17cee7cdaa50131c0ed64c198aa9bc1f0d5e5d918b1a6f6ba647b6a84"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CMTM8_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "e8ad86139c5fd0497eac4e3bd0a9ecf159ed8a355fb0033a1ebd5f5c2a26f7eb"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\CYSTM1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "4354aedbedd82b834f2a67b47a625f041c96d11be57817177722e70885367be9"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\diagnostics_all_genes.csv",
+    "bytes": 11713,
+    "sha256": "395c620151ea45294eeadc6a8ed6eead58c107c6768aa1b2c67e20a5cf4af807"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\FOXQ1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "b99f204a117048cfc54aceb3bb57faecce47a4c17047c58d5ca2d04544a9af1d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\GFPT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "b4c60f8653e1b72c7ada7e04e006fdf60e8bffbcd94e937667183579f8f9de88"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\GOLPH3L_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "50eaeb47f6cadf0f1ae647fdd8a1f53822d2fd392af6900e595b2a534ab5e19a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\GSTO2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "610d87927371d34140d80c4a8ce5c678c8f68e013ba5a62372f852b2a9984087"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\KDELR2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1125,
+    "sha256": "adec81e10419f785d41428efe3b6d232b7562cec1087dddb50badddfbc8c7abe"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\KLF5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "e35399a46dc14d043b2f6376c45386b0bc01f83bee1ca16c32e6ba3a61e8cf17"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\LRRC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "c5058cb6bc692ac518bed268e598de0dc19f40882fc7c4997bf12e3894e13f91"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\MANSC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1114,
+    "sha256": "e75237d5e06f0b48e324d64550db1dd2cf3ad4bbbd1633cda8c34754957b7144"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\MUC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 985,
+    "sha256": "50530710f03de3a63cefb7c0ca9fe23f1e0f9d5cddad43f615c8fa2e1e32d888"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\PCDH1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "1af3bf975ff245b4fef18bb74e9ac44d52c2c0d1635c54decd334e03725686a3"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\PLEKHA5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "e41e28af383e7505ced489750e6f966e53e31c0b67352aa76d033395ef49f73f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\PLEKHA6_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "178ec0037f4c7a748fdde24d760f5db797aae3b1205cd9907e5bc8c7b1f2de4d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\POLR2C_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "999b1ff9870b09a2f76c3169674aefb89230a017419ed75557c689af8b521fb5"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\PPL_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 498,
+    "sha256": "887ade187d53b60ffd1b3d7a1b4a2c44486d4a7e2598c0aa7ffda507fe39c2c0"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\PPL_primary.csv",
+    "bytes": 621,
+    "sha256": "50e1c1866e29fc14d610deb757dd8a6cbb5377c12efd176eb54e018c8d32b09a"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\primary_all_genes.csv",
+    "bytes": 18414,
+    "sha256": "e8a1212a77df2993eb2e243e92596840b43d98cbe54986ba6d17f4e32ed942e2"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\RIN1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "dff34ae3e375165729585bd63e254745131028e60ec38c02d8da156c0c54431f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\RIPK4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "8531c1434a80e54cae03ae8354dd992531440aae95652db0bf9cc7d0270a1c04"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\S100A10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 817,
+    "sha256": "d91cef69b3214c938c42210f190138efa205202d36be5c61900f27ffd8ccca14"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\SCCPDH_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 983,
+    "sha256": "d4e5e1608aa76a61b8c5c6a3ebc3a5fc7bf6bafc1cd303fe65a0123a959d711b"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\sensitivity_estimators.csv",
+    "bytes": 11640,
+    "sha256": "e33364fca9b3cfc6449185d2ec48dc77cf0868d8c226f14f64badeb9d21a55b4"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\SH3BGRL2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 2995,
+    "sha256": "d3d6a0181ec86d277a037a88baf172195c77e5757cd4a54e220cdda554cc42f4"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\STARD10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "26e844c7dbd57f1c4163570a4feaa81631302b6c6c79c1bcc68478b266d76cc1"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\STX3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e8e9a53a46948d862f2f23b16d40a49cf36512947851be8c7aa554754b68e441"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\TMC4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 675,
+    "sha256": "0bc5982f0b45af022a19e58d2b50a4fd4e8c2766921e9c9684a313fb4b67b6d7"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\TMED3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 668,
+    "sha256": "12ae544f8eb633637623d2df000d67aa8d9cb132f978f1a4cb04127d0be1493d"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\TMEM63B_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f93ab51d6285b57f1f70694092f339fdf3c95d537c84f9afd7179ad184a3476f"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ebi-a-GCST90018893\\TOB1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 678,
+    "sha256": "7d2cd1aac22a87551034eb2043b1e5b2055c6f645aee75d88f7666d1a5ee57b5"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\all_harmonised_with_QC.csv",
+    "bytes": 8752,
+    "sha256": "ce1151b2537f5013eac4162a54077d369c5e92a392e7497a478dd14891075054"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\diagnostics_all_genes.csv",
+    "bytes": 2577,
+    "sha256": "2c04eddd16e2d0e5cfc6a7930462ca11dff505e8bf169b3ba911ad2c643c4e69"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\PPL_primary.csv",
+    "bytes": 232,
+    "sha256": "2a6bd58de1ae185285517440362a3d6e47e50f871a66b3c671be0a8416eef169"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\primary_all_genes.csv",
+    "bytes": 4694,
+    "sha256": "ccea9023c3124b4bd54012a647a8228222a07db0b8d4d09137ca736342d41e16"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\sensitivity_estimators.csv",
+    "bytes": 618,
+    "sha256": "c6086ad478ad76647cb4a9cc2216e8711e2fdd5268f5f58844fffc403d28e1d1"
+  },
+  {
+    "path": "offline_reproduction_a3b8684e347\\ieu-a-822\\SH3BGRL2_ieu-a-822_leave_one_out.csv",
+    "bytes": 1442,
+    "sha256": "21165bde9533d80912f95e7055d81d7d2558dd3f56945c1aa0ec711ed35d2738"
+  },
+  {
+    "path": "plot_PPL_results.R",
+    "bytes": 6365,
+    "sha256": "4c0769b7c0cb49f5ae0250f3eb6ed4d2cb3a5e1930c7cf09f5c5e5003c072fae"
+  },
+  {
+    "path": "PPL_coloc_all_settings.csv",
+    "bytes": 10381,
+    "sha256": "69d3d0173e3ee907dcae7188a3de0dba85472e4209451277c832abf629f8109c"
+  },
+  {
+    "path": "PPL_coloc_main_results.csv",
+    "bytes": 649,
+    "sha256": "6749aedb507d0a7a3d9560d525dc2aa24eac24c22597dc0bcbf61df78e0150e8"
+  },
+  {
+    "path": "public_results\\GCST90018673_coloc_default.rds",
+    "bytes": 443166,
+    "sha256": "4fc9d4a28d47b11e555b72a768781729a518772c7af8a1a21f014593d0381847"
+  },
+  {
+    "path": "public_results\\GCST90018673_coloc_matched_all.tsv",
+    "bytes": 1174960,
+    "sha256": "ca9ac25b383b8c535e5fa934d9dc611943be5efb3906e10176fda8b9e621040a"
+  },
+  {
+    "path": "public_results\\GCST90018673_coloc_per_variant.tsv",
+    "bytes": 1129432,
+    "sha256": "04b9722132df722f0e8c6c3dcbd45a32f145c7edf6cf9f2505265c92e74b2d03"
+  },
+  {
+    "path": "public_results\\GCST90018673_PPL_harmonised.tsv",
+    "bytes": 774,
+    "sha256": "babc06facd107d6c94a901a0d0a449faee8e852abc72b23e6ecece0db2e197d5"
+  },
+  {
+    "path": "public_results\\GCST90018673_rsid_alias_audit.csv",
+    "bytes": 5147,
+    "sha256": "235d37ae27f438014c088b197013be1228d00e657848719cfb2f9020b2490d1f"
+  },
+  {
+    "path": "public_results\\GCST90018893_coloc_default.rds",
+    "bytes": 679207,
+    "sha256": "7d66d194c278152c6aff042d38b3f8160b017010544ad229de14eb5e28f5d4fa"
+  },
+  {
+    "path": "public_results\\GCST90018893_coloc_matched_all.tsv",
+    "bytes": 1719372,
+    "sha256": "c98fffeda4565545379c19d1c549ff7bd27c90de82845d8b0f482957593ccf98"
+  },
+  {
+    "path": "public_results\\GCST90018893_coloc_per_variant.tsv",
+    "bytes": 1868735,
+    "sha256": "6e3ecb9222960dc256a7dbbf85fa7b67634bf368cba7692c6fc3bfd789b20914"
+  },
+  {
+    "path": "public_results\\GCST90018893_PPL_harmonised.tsv",
+    "bytes": 1008,
+    "sha256": "06c0d1be1bad00b0cadb07928556026047120ca4b824449b3bec70faa3977a8f"
+  },
+  {
+    "path": "public_results\\GCST90018893_rsid_alias_audit.csv",
+    "bytes": 6308,
+    "sha256": "4ae7a3ac85037469405c9d040094ec12db1930c05a0667849e5cfae1ba2a7be8"
+  },
+  {
+    "path": "public_results\\independent_validation_and_peak_coverage.csv",
+    "bytes": 428,
+    "sha256": "103da60ca67443215cfe13ddab6fbb80db6293cc0dcbb622ed87fb85fa6ecb90"
+  },
+  {
+    "path": "public_results\\PPL_Cochran_Q.csv",
+    "bytes": 187,
+    "sha256": "9efc148c3d91fc51fdb165a1030d440b9f4f11ba674bf0ad085d007806427a9e"
+  },
+  {
+    "path": "public_results\\PPL_coloc_matching_QC.csv",
+    "bytes": 124,
+    "sha256": "9031daefe2f3e9e0f790a65cb85819e8d33104b6e368ae4a74fa5a557ddc6f4e"
+  },
+  {
+    "path": "public_results\\PPL_coloc_prior_window_scale_sensitivity.csv",
+    "bytes": 5276,
+    "sha256": "4f34478ed4065fb7d07ba1f4a27c911a2f1016cf293074b2a6fd2846a359df2f"
+  },
+  {
+    "path": "public_results\\PPL_coloc_rsid_alias_sensitivity.csv",
+    "bytes": 390,
+    "sha256": "9666e9b0e180348fea7d396ec012115f3079bd60ef044d9b882164410ec991f1"
+  },
+  {
+    "path": "public_results\\PPL_leave_one_out.csv",
+    "bytes": 696,
+    "sha256": "0b43d648a7bab850622ed86105fa7f0390fdfb6a9826ad2b8d17f61e007094c5"
+  },
+  {
+    "path": "public_results\\PPL_MR_instrument_flow.csv",
+    "bytes": 142,
+    "sha256": "aa25a975446330510998beee9f396173e9c5e1804c76ef39ef29b2074986f4f0"
+  },
+  {
+    "path": "public_results\\PPL_MR_public_cohorts.csv",
+    "bytes": 556,
+    "sha256": "1f6d0e6305551ffcea91f21ab59b3393dda1c13763d2d0ccb41d7622608d613b"
+  },
+  {
+    "path": "refresh_8e649465ba\\all_primary_across_outcomes.csv",
+    "bytes": 57892,
+    "sha256": "a8505f3f097514176ae15e037499cb7dc844d724c65feca4312bdba08e04ee89"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\all_harmonised_with_QC.csv",
+    "bytes": 38426,
+    "sha256": "8cf81f373738b5baae7b93aeea194d9926212035484dd31867db8aff23abec74"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\C1GALT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5dbad5227104a15c57f8786de295e84678642107ffc495c42ddb2e67ad2e10bf"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\CAMK2N1_bbj-a-140_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "28168949eb9abe36b27c40953f65a02f1359f829133c31f759d98320a4407c5b"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\CAPN5_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "7ae9b80afabf25a767e7196770ea2e9429b4d879e372ee574f778f994a61f606"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\CDCP1_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "c20bff3455fe3747a2ff9ea896ff523732e04e837ec5145f63334522ee7fc630"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\CMTM8_bbj-a-140_leave_one_out.csv",
+    "bytes": 660,
+    "sha256": "f40698e51038574aeba23a85371d8cda4ab7649f05a442f60fb06e392714edb4"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\CYSTM1_bbj-a-140_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "a27696fc001960d9e5da04b9e14fe333ae2afd0a7c33f4b77707da361fa1dd2f"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\diagnostics_all_genes.csv",
+    "bytes": 9566,
+    "sha256": "04845ecece42aa938577be75fcf67161d7e7d4505199f96592a7455521b4f1a0"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\GFPT1_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2fbfc5e4ec4c23173a19c4388627a1a98d396958ef74719825cb8a3825ac1f1a"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\GOLPH3L_bbj-a-140_leave_one_out.csv",
+    "bytes": 482,
+    "sha256": "1dd8fcba34093ea7525f4664bb1a2d37a0f43fc27512042555df6604db1ba5fb"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\KDELR2_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "ab522c55ff594c2123647f7a172496e7eb83abaea7cb9d81623d64aa20304775"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\KLF5_bbj-a-140_leave_one_out.csv",
+    "bytes": 664,
+    "sha256": "49452e75d2f649d9871072f814be0ee286c152478df20dceaca63955203440be"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\MANSC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 829,
+    "sha256": "d7d19745b1b395c888194814fa03b4644d100cd7f54c864272452824ef842439"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\MUC1_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "559228b72fcda6c359837b49d4ce5a856cdd8fac56a8af02575f2f1a31e6dae1"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\PLEKHA5_bbj-a-140_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f471fa9ec5e8f62f805fd66d4b8241c848d15611487061260b9dee6567fe8b16"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\POLR2C_bbj-a-140_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "11bf9da7102e05955a588eb65b46c0b1aa922e9191a1f5c24865b5bc05a5127c"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\PPL_primary.csv",
+    "bytes": 541,
+    "sha256": "772a5c79565a1c608862d22600ae5ec438ce5612a3269d94b761116be06b4d90"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\primary_all_genes.csv",
+    "bytes": 15329,
+    "sha256": "2da163177b9d60b28fab5f723d3bea277ca276aca67212ce581b48854a459ea3"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\RIN1_bbj-a-140_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "65ecb2fddd5e910abe7ef69ab3498aa5b671061476b7d9560b9d4ec2796ea853"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\RIPK4_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "1f574b4f954cd5844cffedab7628ac5528440a1ac0c7c5f7bd4ed21d236f0eef"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\S100A10_bbj-a-140_leave_one_out.csv",
+    "bytes": 810,
+    "sha256": "4f290d331eead8de08ea44a779006bca31f49d6c25b3699c41689c07ab8b3ae2"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\SCCPDH_bbj-a-140_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "8d84390614109617080db86e096816db392fc83caab50ae5fdeb998a6d714913"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\sensitivity_estimators.csv",
+    "bytes": 5465,
+    "sha256": "7afd5a9f504a09fc7a39d4910778f982a5dcf8a116972449c19ee5b488e2cdcf"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\SH3BGRL2_bbj-a-140_leave_one_out.csv",
+    "bytes": 2520,
+    "sha256": "ddc4f6f1ab447a0b6fa1c4d7dc84d0157d0674f85e35a00dd342a733c844afbb"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\STARD10_bbj-a-140_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "a830f22e3151816aabf54c37de77305910bb31aaff7a8ccbe8d3b6bdbeaa0b65"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\STX3_bbj-a-140_leave_one_out.csv",
+    "bytes": 490,
+    "sha256": "86dad82d0b9068d8767c33d3f73d70c371e71af8e681628acb6d12796e013c21"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\TMC4_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "b6d20977a1675b7f43928e09630b5eb6cc0e634c745a54e6ad56185b0ab72643"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\TMED3_bbj-a-140_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "428ae36772ba4e0f05fd0db9fd73daccc83dad896b7b7d268ba4ab5fb7e5f725"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\TMEM63B_bbj-a-140_leave_one_out.csv",
+    "bytes": 484,
+    "sha256": "3128aa90f078af5223c23cd373ff8deaa3ca8da1e880de2778ffcf3c5dbe0e43"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_exact_SNP\\TOB1_bbj-a-140_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e25da6f38e51a3b7cfc8a3b6041ba11a04feaa2e43196a8afc957ac5805a185b"
+  },
+  {
+    "path": "refresh_8e649465ba\\bbj-a-140_PPL_SNP_flow.csv",
+    "bytes": 673,
+    "sha256": "30428ba949c8d87a0081c86d48b4c08468f01413eb7a95c63deb3162a077be1d"
+  },
+  {
+    "path": "refresh_8e649465ba\\dataset_metadata.rds",
+    "bytes": 671,
+    "sha256": "9812a49d8ad9e87a2377f6e29ad6f9967bbe3374b580ab37ff13c029da04ed22"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\all_harmonised_with_QC.csv",
+    "bytes": 43239,
+    "sha256": "4dcba4cced1bcbde584a5d1735c1a247377fbbf54746ac4d4a361fe067cbba35"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\BAIAP2L2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "5895c73d673c69bec7c0b21fc739ba5fbcc1a5d087031f67140b2aa71264b5eb"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\C1GALT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 488,
+    "sha256": "4bd5b9979349b57259634e72b3d1507bdece7a85b1b73422882370e15a83652a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\CAMK2N1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "a17a288ed2cb01e9d7941662eb4508f34726f5743f60dcce10cd04ea9b98dba6"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\CAPN5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "00e42dc4d2f9c078b66c791a55ebb2ca9eb479cc6488f7d441dc6f868db2f620"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\CDCP1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "fea1694c1dc4fc3489002bb3fd60173c67b403de8463979d491c58a538ea9060"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\CMTM8_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "8a5724723b52c68069ffd44a37ba662a89ba7536ca5ec9ee439fe77cc9d45b75"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\CYSTM1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "367e882803709b5a633ebb8f0fd7cd62a865c20829246dbc2da1e8e598b080a5"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\diagnostics_all_genes.csv",
+    "bytes": 10507,
+    "sha256": "190306346bce79f79dfa24c5ab7e7779bceaae966858ce10692bc009e339ae7f"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\GFPT1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "dd009c7df84596db891d54d8667f4c46428ada419cb71fa9a261eb8576f6fa4d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\GOLPH3L_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 481,
+    "sha256": "e2a063e949bb045da097e9db081d4cc3d95c2ce159eed0fd47f8ca6317beffec"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\KDELR2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 823,
+    "sha256": "7dfaa1ff7912daeda64677e78d11bc61e1dc8161c8a6a80a91b6cda8b4c8f175"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\KLF5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 663,
+    "sha256": "fff2474c7e7daa6b0b4ba537040bf98130637ea5f97498819eb45fc4c20d2e0a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\MANSC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 821,
+    "sha256": "fd13689559d35c781605df3e816dff75a9c205c87f1445fd551983508b61a31d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\MUC1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "56d348bdb9a24f31f055bb170d38a5ede014daf299256143bc4485482afba2b3"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\PCDH1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 479,
+    "sha256": "6c2fc78066d61cf86f1cc304dc2a75e97c3ad7116d217e96084e1daa942db81f"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\PLEKHA5_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "5776be08e08f1107b20d2bbff07a097210b402e5ab36b91d95b97ef2c981feb7"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\POLR2C_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "0496596f91ab9c682a62cd30a194ed00f9ed881538ff36c5a8d286e0f60b1770"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\PPL_primary.csv",
+    "bytes": 558,
+    "sha256": "d785ff9b80d9d2a78716f5e164bdf28df8573d4f70e2c49f1d921ea9de6cafb2"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\primary_all_genes.csv",
+    "bytes": 16871,
+    "sha256": "ceac3e06295840d2dbfd5c75cb9f6784f25505db67ac5e515f05781ae9b4f0ad"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\RIN1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 674,
+    "sha256": "947ed4a0cf5d16f2c83573e364274ed7847118e4f5de7fbfc6583d0ea42a7b38"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\RIPK4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "72f0e398f9f2f4f210039fa7186bf0e9290ab46a667eeb6aa0a3dafa98ee3ca2"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\S100A10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 811,
+    "sha256": "89094c16c653b865297ee91327f0922b19ccbce68ba74180a5a1833c3f7bb1c5"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\SCCPDH_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "2e8e58bcbcd03d470e3dff69c56176dcf7b5b7385437318a9b3aab1b718f0899"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\sensitivity_estimators.csv",
+    "bytes": 6892,
+    "sha256": "9d7711a12bc20131a765c3f1edcbb4e65bc802b330a4c9a2094e13b74de9d1d2"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\SH3BGRL2_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 2369,
+    "sha256": "f3353151f0e649a7952d3943355046abb32680ee75e1f3d5ff682c597432bccf"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\STARD10_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "d67b86113db4b5324b9cba8e7a3e8a612efcfad5ab01f72d72abf3e1496d481a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\STX3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "9cf935df1eb97d76a06b841ecca626699f156370f179288fc20be7b305e53378"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\TMC4_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "2c260281b7b67708e8d66a7ffcd96d8d207da7e85737aca9dc3c112d9d374390"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\TMED3_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "d80ef4243898b07ad768cd5f4ea6917513fdd4ac4ed55c03c9caf6852dd3871b"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\TMEM63B_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "1e425ed89806853530d3ddbdb5448ca8a328b757946a15a04e303a670284d504"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_exact_SNP\\TOB1_ebi-a-GCST90018673_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "60964304e24149d59a0befbfa87bfdb1ff8e89015b208ada8d6fb6cd65f24e2a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018673_PPL_SNP_flow.csv",
+    "bytes": 673,
+    "sha256": "30428ba949c8d87a0081c86d48b4c08468f01413eb7a95c63deb3162a077be1d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\all_harmonised_with_QC.csv",
+    "bytes": 58011,
+    "sha256": "fe4e8d2e30b2b4ec77afdcdaa66039a69dfb763457f37aebfbb0511253dea889"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\B4GALNT3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "46c675e24d500e0430a0061f09448657556b8b463b7ff8d33aaf7640779d2ddd"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\BAIAP2L2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 485,
+    "sha256": "3011af5664617b9f08e3bb87ecf130fb5db99a704266d0f0026e093b42020561"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\C1GALT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 836,
+    "sha256": "59d6abde3ff9ad6ef80a036b4affa93df35f25123faa698ac4e409399b6a53d3"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CAMK2N1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 815,
+    "sha256": "57a2a78dc9971c2d74055c05e7e5efae8ecebdf163c49eae2e561b1838ebe607"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CAPN5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 673,
+    "sha256": "01f5ccb4d7cc0cff83ac82abfd417f4c336423b2fec22c86674fb3ad03057433"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CDC42BPA_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "4e471beff66f64199ab4819a025bbe08aa85ed6cd6b637375d2ad8be7490d6e0"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CDCP1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 487,
+    "sha256": "3bf631a17cee7cdaa50131c0ed64c198aa9bc1f0d5e5d918b1a6f6ba647b6a84"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CMTM8_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "e8ad86139c5fd0497eac4e3bd0a9ecf159ed8a355fb0033a1ebd5f5c2a26f7eb"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\CYSTM1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "4354aedbedd82b834f2a67b47a625f041c96d11be57817177722e70885367be9"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\diagnostics_all_genes.csv",
+    "bytes": 11713,
+    "sha256": "395c620151ea45294eeadc6a8ed6eead58c107c6768aa1b2c67e20a5cf4af807"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\FOXQ1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "b99f204a117048cfc54aceb3bb57faecce47a4c17047c58d5ca2d04544a9af1d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\GFPT1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "b4c60f8653e1b72c7ada7e04e006fdf60e8bffbcd94e937667183579f8f9de88"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\GOLPH3L_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 671,
+    "sha256": "50eaeb47f6cadf0f1ae647fdd8a1f53822d2fd392af6900e595b2a534ab5e19a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\GSTO2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 492,
+    "sha256": "610d87927371d34140d80c4a8ce5c678c8f68e013ba5a62372f852b2a9984087"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\KDELR2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1125,
+    "sha256": "adec81e10419f785d41428efe3b6d232b7562cec1087dddb50badddfbc8c7abe"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\KLF5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 665,
+    "sha256": "e35399a46dc14d043b2f6376c45386b0bc01f83bee1ca16c32e6ba3a61e8cf17"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\LRRC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 669,
+    "sha256": "c5058cb6bc692ac518bed268e598de0dc19f40882fc7c4997bf12e3894e13f91"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\MANSC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 1114,
+    "sha256": "e75237d5e06f0b48e324d64550db1dd2cf3ad4bbbd1633cda8c34754957b7144"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\MUC1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 985,
+    "sha256": "50530710f03de3a63cefb7c0ca9fe23f1e0f9d5cddad43f615c8fa2e1e32d888"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\PCDH1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 483,
+    "sha256": "1af3bf975ff245b4fef18bb74e9ac44d52c2c0d1635c54decd334e03725686a3"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\PLEKHA5_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 825,
+    "sha256": "e41e28af383e7505ced489750e6f966e53e31c0b67352aa76d033395ef49f73f"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\PLEKHA6_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 491,
+    "sha256": "178ec0037f4c7a748fdde24d760f5db797aae3b1205cd9907e5bc8c7b1f2de4d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\POLR2C_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 672,
+    "sha256": "999b1ff9870b09a2f76c3169674aefb89230a017419ed75557c689af8b521fb5"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\PPL_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 498,
+    "sha256": "887ade187d53b60ffd1b3d7a1b4a2c44486d4a7e2598c0aa7ffda507fe39c2c0"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\PPL_primary.csv",
+    "bytes": 621,
+    "sha256": "50e1c1866e29fc14d610deb757dd8a6cbb5377c12efd176eb54e018c8d32b09a"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\primary_all_genes.csv",
+    "bytes": 18414,
+    "sha256": "e8a1212a77df2993eb2e243e92596840b43d98cbe54986ba6d17f4e32ed942e2"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\RIN1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 670,
+    "sha256": "dff34ae3e375165729585bd63e254745131028e60ec38c02d8da156c0c54431f"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\RIPK4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "8531c1434a80e54cae03ae8354dd992531440aae95652db0bf9cc7d0270a1c04"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\S100A10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 817,
+    "sha256": "d91cef69b3214c938c42210f190138efa205202d36be5c61900f27ffd8ccca14"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\SCCPDH_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 983,
+    "sha256": "d4e5e1608aa76a61b8c5c6a3ebc3a5fc7bf6bafc1cd303fe65a0123a959d711b"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\sensitivity_estimators.csv",
+    "bytes": 11640,
+    "sha256": "e33364fca9b3cfc6449185d2ec48dc77cf0868d8c226f14f64badeb9d21a55b4"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\SH3BGRL2_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 2995,
+    "sha256": "d3d6a0181ec86d277a037a88baf172195c77e5757cd4a54e220cdda554cc42f4"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\STARD10_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 486,
+    "sha256": "26e844c7dbd57f1c4163570a4feaa81631302b6c6c79c1bcc68478b266d76cc1"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\STX3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 677,
+    "sha256": "e8e9a53a46948d862f2f23b16d40a49cf36512947851be8c7aa554754b68e441"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\TMC4_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 675,
+    "sha256": "0bc5982f0b45af022a19e58d2b50a4fd4e8c2766921e9c9684a313fb4b67b6d7"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\TMED3_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 668,
+    "sha256": "12ae544f8eb633637623d2df000d67aa8d9cb132f978f1a4cb04127d0be1493d"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\TMEM63B_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 489,
+    "sha256": "f93ab51d6285b57f1f70694092f339fdf3c95d537c84f9afd7179ad184a3476f"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_exact_SNP\\TOB1_ebi-a-GCST90018893_leave_one_out.csv",
+    "bytes": 678,
+    "sha256": "7d2cd1aac22a87551034eb2043b1e5b2055c6f645aee75d88f7666d1a5ee57b5"
+  },
+  {
+    "path": "refresh_8e649465ba\\ebi-a-GCST90018893_PPL_SNP_flow.csv",
+    "bytes": 676,
+    "sha256": "e2650c243d738e5f54ec5b9396ea9418a02f152eacc2688bbb8e7831180d047f"
+  },
+  {
+    "path": "refresh_8e649465ba\\fetch_status.csv",
+    "bytes": 212,
+    "sha256": "2ff67298cbb710d80c1dfb495025b8888b4d7eeb9d2ce3b6beffb714a383b774"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\all_harmonised_with_QC.csv",
+    "bytes": 8752,
+    "sha256": "ce1151b2537f5013eac4162a54077d369c5e92a392e7497a478dd14891075054"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\diagnostics_all_genes.csv",
+    "bytes": 2577,
+    "sha256": "2c04eddd16e2d0e5cfc6a7930462ca11dff505e8bf169b3ba911ad2c643c4e69"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\PPL_primary.csv",
+    "bytes": 232,
+    "sha256": "2a6bd58de1ae185285517440362a3d6e47e50f871a66b3c671be0a8416eef169"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\primary_all_genes.csv",
+    "bytes": 4694,
+    "sha256": "ccea9023c3124b4bd54012a647a8228222a07db0b8d4d09137ca736342d41e16"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\sensitivity_estimators.csv",
+    "bytes": 618,
+    "sha256": "c6086ad478ad76647cb4a9cc2216e8711e2fdd5268f5f58844fffc403d28e1d1"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_exact_SNP\\SH3BGRL2_ieu-a-822_leave_one_out.csv",
+    "bytes": 1442,
+    "sha256": "21165bde9533d80912f95e7055d81d7d2558dd3f56945c1aa0ec711ed35d2738"
+  },
+  {
+    "path": "refresh_8e649465ba\\ieu-a-822_PPL_SNP_flow.csv",
+    "bytes": 670,
+    "sha256": "91f0b8b9d72ba3c49c8e9709e98e3564995fed86d473cd1d5c9715bb9309bed6"
+  },
+  {
+    "path": "refresh_8e649465ba\\mr_input_bbj-a-140.Rdata",
+    "bytes": 22400,
+    "sha256": "287749141af885856b00622e492d69de2fe8af0029990c9ca9bb359e931849ec"
+  },
+  {
+    "path": "refresh_8e649465ba\\mr_input_ebi-a-GCST90018673.Rdata",
+    "bytes": 24235,
+    "sha256": "02f35f629bd30f6b08d0da04d7af0915dd607956704d338a00855dc6a7a5602c"
+  },
+  {
+    "path": "refresh_8e649465ba\\mr_input_ebi-a-GCST90018893.Rdata",
+    "bytes": 29055,
+    "sha256": "602a1b4d25e0208edcbbd0ae48712fd7f1c6cf10ac4cf00c8810c4e783523271"
+  },
+  {
+    "path": "refresh_8e649465ba\\mr_input_ieu-a-822.Rdata",
+    "bytes": 12022,
+    "sha256": "f968357f7f47609fa03b4584760eb48fee981bbc640882caa79f1e6ff81c089a"
+  },
+  {
+    "path": "refresh_8e649465ba\\PPL_all_outcomes.csv",
+    "bytes": 1422,
+    "sha256": "8c43d847974dde951b562bc83da23ed834b5c12ee00ef33231fcaf2347713592"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_3932508_raw.rds",
+    "bytes": 30903,
+    "sha256": "15381a6ea28bcfd3be688fa5d6275d271c68d8df6dd119105492ef7f3d2e2e10"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_4132508_raw.rds",
+    "bytes": 26684,
+    "sha256": "fa077d8703cde959c0682101e9c8c06dbee4f7e78d371291f3f6ca31baf53f42"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_4332508_raw.rds",
+    "bytes": 18374,
+    "sha256": "68b1f45ae81d9ffb98dc11304a5a80acce1b08f306889482b27997714da7b740"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_4532508_raw.rds",
+    "bytes": 18654,
+    "sha256": "e94b9101aebee4a3384d9b6ed1e33c7edba946228810a233ab50f28aca97f981"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_4732508_raw.rds",
+    "bytes": 24608,
+    "sha256": "7a5faf5f4b58d74b3dea5279375611a05e609ae4bb7e1a8be15c106641c0f4f6"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_4932508_raw.rds",
+    "bytes": 28979,
+    "sha256": "81fb7f938ea7d921a2a68fcc81c9e2084427ea38e26dee311195c9af25652103"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_5132508_raw.rds",
+    "bytes": 21744,
+    "sha256": "55c9dd8fa23d7a049eb478f932f21c066296128214dae142ed995785780502ec"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_5332508_raw.rds",
+    "bytes": 26150,
+    "sha256": "33fe4c31d9f0357445c9ab2522c7cf99c8ebafee56bc1d3243252d6f9d0b7124"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_5532508_raw.rds",
+    "bytes": 48407,
+    "sha256": "f444f5c647f0c9462893f54afcaef7c8f372775f35974b042e40d92a1dc77347"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_5732508_raw.rds",
+    "bytes": 43599,
+    "sha256": "d3176cfbb434e3b5b30848c29b200a0645742357dcbd0170be34243aa3c88334"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_5932508_raw.rds",
+    "bytes": 14719,
+    "sha256": "f724828653b9f37c6d6d844a068be82024f18e1412f6e0c6cd45f9f1321633a3"
+  },
+  {
+    "path": "regional_data\\bbj-a-140_GRCh37_region_raw.csv",
+    "bytes": 701257,
+    "sha256": "331cef06d9ebfc3bae30ed143c17e9d1868a28e01166fe7908d78230fc24ec81"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_3932508_raw.rds",
+    "bytes": 38280,
+    "sha256": "df8f02e06a53adfc9c928451c63f20f43308dae0f68428df96c512e053d23324"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_4132508_raw.rds",
+    "bytes": 43693,
+    "sha256": "46904ac87683913d8fb7c7c4d43460f98c45ef39d8e9952808a644067aaa5fdf"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_4332508_raw.rds",
+    "bytes": 33119,
+    "sha256": "05cca71f7e84720839234491a75850e8ceed37ce5bf2c22dee7a4ec054040fac"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_4532508_raw.rds",
+    "bytes": 38700,
+    "sha256": "026eb7e49a9fec0d8c9ee344c7fcaa16a4f048c9df33b7a6d18bcd84314adbeb"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_4732508_raw.rds",
+    "bytes": 39517,
+    "sha256": "99857c96360af2956bd1b6c26eb2da9b95687ca03705f5aba6665641a6eaed65"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_4932508_raw.rds",
+    "bytes": 47604,
+    "sha256": "da8e41a3fa9f1b8ff2dacebe232ac8731ae072a62a8f1c363e004bb84cd15243"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_5132508_raw.rds",
+    "bytes": 53630,
+    "sha256": "3a89056bb1abc503f814dac0ac413af98c4541f81d39ca88a72dfd77ef6acc6c"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_5332508_raw.rds",
+    "bytes": 53930,
+    "sha256": "a9b84655457e6e6b2e93bcfa317fd96b0e68f9b2b908b0192ea23aa0aebd12d6"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_5532508_raw.rds",
+    "bytes": 72659,
+    "sha256": "2e588523d2159a8d24f79bbadb73ccedcd97a086dd04d6f0d1687be28adafd38"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_5732508_raw.rds",
+    "bytes": 60580,
+    "sha256": "6c0f156ec1bdbcf025983a8917ada3085548e31cec3953540891dde95907234c"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_5932508_raw.rds",
+    "bytes": 11719,
+    "sha256": "8c4c88e7e4762c6680afb008b1f7195777f2b05e5983e1fc93156a3061d45ea7"
+  },
+  {
+    "path": "regional_data\\eqtl-a-ENSG00000118898_GRCh37_region_raw.csv",
+    "bytes": 1331008,
+    "sha256": "45bc5b9f84798ddba3a068c78249f5492468c66fcefabc73358262110b69d780"
+  },
+  {
+    "path": "regional_data\\GCST90018673_GRCh38_16_3800000_6100000.tsv",
+    "bytes": 1297777,
+    "sha256": "bbea1b909ade7812f4eb771afed84a0a5e64036600dba7d65adcb33e07631739"
+  },
+  {
+    "path": "regional_data\\GCST90018673_provenance.json",
+    "bytes": 509,
+    "sha256": "7713974ff79f96f8822b400c1c2b012d9defdad88d2b0f275f4bb98f764bc96d"
+  },
+  {
+    "path": "regional_data\\GCST90018893_GRCh38_16_3800000_6100000.tsv",
+    "bytes": 1967612,
+    "sha256": "f65f22110c60e9f84ea4ffbb831514621b7bf4d532b2da1b9e375d80adcee275"
+  },
+  {
+    "path": "regional_data\\GCST90018893_provenance.json",
+    "bytes": 509,
+    "sha256": "adee1cc806b1e1d5e9909c192ff26c14c12de62dd10b7805c3af91885cac5ea2"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_3932508_raw.rds",
+    "bytes": 2664,
+    "sha256": "0f4bb6d94cbbcd741809e90518cdbeb0213cbafc97a0a1ec8506b9000cd07033"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_4132508_raw.rds",
+    "bytes": 2284,
+    "sha256": "a6d4df1a925d182dfd47f685ce96d8dc52735cab95916d8b46ab3583f0c3622c"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_4332508_raw.rds",
+    "bytes": 964,
+    "sha256": "d35f94bf53ff23a37bb9117640f77b2f08c6c79c07102675572ad39e796c5a75"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_4532508_raw.rds",
+    "bytes": 962,
+    "sha256": "b710fc66a7db6c5cec904cc730ec8bce6530dcf449fb5be6a1bd7b8efcefc52b"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_4732508_raw.rds",
+    "bytes": 1590,
+    "sha256": "a1f4a711a1c82ea78f2f264340ffc85364a66f885234c404c6d8fb7b0d402b77"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_4932508_raw.rds",
+    "bytes": 2385,
+    "sha256": "882c4ce522fb77f0f8d422a773616d0d0bc69c717d38bc140be2951ca7d3f70b"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_5132508_raw.rds",
+    "bytes": 1192,
+    "sha256": "7b66b6d0d62da8136ff228a665376da5cebb78509a7a25135a3d78f8cfa8a32e"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_5332508_raw.rds",
+    "bytes": 1615,
+    "sha256": "66b9edfb2e42cf0af61f563259d3ed5fd2d8f0d185d38fe1ea038084686d4ac0"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_5532508_raw.rds",
+    "bytes": 3016,
+    "sha256": "d50bf8613f0292b10eebce3c9ccdedc8411293458c6d2ce7ff9cf66122dc9003"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_5732508_raw.rds",
+    "bytes": 2694,
+    "sha256": "61fe8909abaf2f980f4279d2205a5d07ec947904a66c8328888ad246e57fa0e6"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_5932508_raw.rds",
+    "bytes": 1270,
+    "sha256": "5724b57da8c4f52ae005050a7399fdd1c65eadb9fd9ff12cd5cf645aeafa2ccf"
+  },
+  {
+    "path": "regional_data\\ieu-a-822_GRCh37_region_raw.csv",
+    "bytes": 43041,
+    "sha256": "18558ccfafbea68033f7d7323cab3b8dae818df9567be7708b0825161f10d045"
+  },
+  {
+    "path": "regional_data\\liftover_qc.json",
+    "bytes": 141,
+    "sha256": "3aad29d9d778a0d8c11acc8446696ecf713daad6a6a77f7ba43944db380d7586"
+  },
+  {
+    "path": "regional_data\\PPL_eqtlgen_extraction.json",
+    "bytes": 521,
+    "sha256": "688efaf9683c10593a8b6c35d9789c827cb04171fa0dc09e1c732a6fc2a0a8fc"
+  },
+  {
+    "path": "regional_data\\PPL_eqtlgen_full_GRCh37.csv",
+    "bytes": 761355,
+    "sha256": "f6cabbe7e9a5070c3dfaa68440f7c699796a8c1a3b0e34700c73dcd0cb830f7f"
+  },
+  {
+    "path": "regional_data\\PPL_eqtlgen_GRCh37_GRCh38.csv",
+    "bytes": 927458,
+    "sha256": "536b530dcb1e59a343f50d62a5f9b899595a600c9e0a5a0d5c35e16f9bf84312"
+  },
+  {
+    "path": "REPRODUCE_OFFLINE.R",
+    "bytes": 1866,
+    "sha256": "fbda7d7b9f034e510d35d9f2342bd90d9a10243f4cf5d5a7cee29fb79886fe32"
+  },
+  {
+    "path": "RESULTS_CN.md",
+    "bytes": 9290,
+    "sha256": "93d2b7b710379d492dee525f1db1afb3608b4292ce9d3600b3efda9a740ce28f"
+  },
+  {
+    "path": "retrieve_authenticated.R",
+    "bytes": 1338,
+    "sha256": "854d3add52f0ce031fb02c26ed4bf62542933c65d693950bb9236870d54b7865"
+  },
+  {
+    "path": "run_public_PPL.R",
+    "bytes": 5021,
+    "sha256": "80cc049056db6c19dd03a81985bf50c6f2c883b10b4d80c34b3c417711faae43"
+  },
+  {
+    "path": "run_remaining_coloc.R",
+    "bytes": 3450,
+    "sha256": "3aa476758c3337017263a520204e28689476e14a51e54b035f0edfc13adbad36"
+  },
+  {
+    "path": "study_metadata.csv",
+    "bytes": 1073,
+    "sha256": "763e9bc50cfc65b066ef2d3ae2c4ed548fdb041763fd519b28799297fdc516ef"
+  },
+  {
+    "path": "study_metadata.rds",
+    "bytes": 671,
+    "sha256": "9812a49d8ad9e87a2377f6e29ad6f9967bbe3374b580ab37ff13c029da04ed22"
+  },
+  {
+    "path": "verify_public_results.R",
+    "bytes": 3108,
+    "sha256": "d6c77ae152d4e92ba2dae7ccc6e3501541a52dac3446fd0f0f35c8d452787cbf"
+  }
+]

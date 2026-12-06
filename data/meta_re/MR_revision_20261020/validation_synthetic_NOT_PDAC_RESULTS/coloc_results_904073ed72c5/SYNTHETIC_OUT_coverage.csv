@@ -1,0 +1,2 @@
+"id","n_exposure","n_outcome","n_shared","fraction_exposure","fraction_outcome","min_pos","max_pos","min_p_exposure","min_p_outcome"
+"SYNTHETIC_OUT",500,500,500,1,1,5000001,5000500,1.01974573169794e-16,1.36412046349406e-14

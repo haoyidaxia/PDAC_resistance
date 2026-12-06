@@ -1,0 +1,2 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval","lo_ci","up_ci","or","or_lci95","or_uci95","min_F_wald","max_F_wald","SNPs","BH_within_outcome","Bonferroni_within_outcome","Bonferroni_87_candidates"
+"eqtl-a-ENSG00000118898","ebi-a-GCST90018673","Pancreatic cancer || id:ebi-a-GCST90018673","PPL","Wald ratio",1,-0.390659047707358,0.194235360934675,0.04429732955875,-0.77136035513932,-0.0099577402753952,0.676610808722735,0.462383634328123,0.990091673866557,873.26925205918,873.26925205918,"rs12102426",0.379147205691192,1,1

@@ -1,0 +1,3 @@
+id,independent_posterior_max_error,min_GWAS_p_from_z,top_eqtl_in_primary_shared,top_gwas_in_primary_shared,top_eqtl_key,top_gwas_key,eqtl_min37,eqtl_max37,shared_min38,shared_max38
+GCST90018673,3.34177130412172e-14,0.000795980146908658,TRUE,FALSE,4872449:G/T,5787879:A/G,3971681,5971526,3922201,5921525
+GCST90018893,6.60134115251271e-197,3.17129141911778e-05,TRUE,TRUE,4872449:G/T,4869613:A/G,3971681,5971526,3921680,5921525

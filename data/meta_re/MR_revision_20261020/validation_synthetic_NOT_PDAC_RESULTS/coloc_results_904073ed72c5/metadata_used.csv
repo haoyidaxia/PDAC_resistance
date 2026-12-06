@@ -1,0 +1,3 @@
+"id","role","file","build","build_verified","dense_unfiltered_verified","source","tissue_or_phenotype","ancestry","effect_scale","N","ncase","ncontrol","sdY","sdY_mode"
+"SYNTHETIC_EX","exposure","ex.csv","GRCh37",TRUE,TRUE,"coloc package fixture; not disease data","SYNTHETIC","SYNTHETIC","synthetic_continuous",1000,NA,NA,1.1,"known"
+"SYNTHETIC_OUT","outcome","out.csv","GRCh37",TRUE,TRUE,"coloc package fixture; not disease data","SYNTHETIC","SYNTHETIC","logOR",1000,500,500,NA,"REVIEW"

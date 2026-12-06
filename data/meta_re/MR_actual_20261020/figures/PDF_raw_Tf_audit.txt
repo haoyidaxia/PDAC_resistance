@@ -1,0 +1,84 @@
+Nature Figure PDF Text Audit
+pdf: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\figures\bbj-a-140_regional_associations.pdf
+minimum required: 5 pt
+minimum found: 1 pt
+text runs: 7
+below minimum: 7
+verdict: FAIL
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform
+
+Nature Figure PDF Text Audit
+pdf: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\figures\GCST90018673_regional_associations.pdf
+minimum required: 5 pt
+minimum found: 1 pt
+text runs: 7
+below minimum: 7
+verdict: FAIL
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform
+
+Nature Figure PDF Text Audit
+pdf: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\figures\GCST90018893_regional_associations.pdf
+minimum required: 5 pt
+minimum found: 1 pt
+text runs: 7
+below minimum: 7
+verdict: FAIL
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform
+
+Nature Figure PDF Text Audit
+pdf: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\figures\ieu-a-822_regional_associations.pdf
+minimum required: 5 pt
+minimum found: 1 pt
+text runs: 8
+below minimum: 8
+verdict: FAIL
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-1-0 1 Tf
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform
+
+Nature Figure PDF Text Audit
+pdf: D:\study\bioinformatics\resource\PDAC_resis\data\meta_re\MR_actual_20261020\figures\PPL_coloc_prior_sensitivity.pdf
+minimum required: 5 pt
+minimum found: 1 pt
+text runs: 11
+below minimum: 11
+verdict: FAIL
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+  - stream 1: /f-0-0 1 Tf
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform

@@ -1,0 +1,6 @@
+"id","trait","build","group_name","category","subcategory","population","sex","author","nsnp","sample_size","year","ontology","unit","consortium","mr","priority","note","ncase","ncontrol","pmid","is_nc"
+"eqtl-a-ENSG00000118898","ENSG00000118898","HG19/GRCh37","public","NA","NA","European","Males and Females","Vosa U",22529,30935,2018,NA,"NA","NA",1,0,"NA",NA,NA,NA,NA
+"bbj-a-140","Pancreatic cancer","HG19/GRCh37","public","Binary","NA","East Asian","Males and Females","Ishigaki K",8885075,196187,2019,NA,"NA","NA",1,0,"NA",442,195745,NA,NA
+"ebi-a-GCST90018673","Pancreatic cancer","HG19/GRCh37","public","NA","NA","East Asian","NA","Sakaue S",12452059,159700,2021,NA,NA,"NA",1,NA,"",499,159201,34594039,NA
+"ebi-a-GCST90018893","Pancreatic cancer","HG19/GRCh37","public","NA","NA","European","NA","Sakaue S",24195229,476245,2021,NA,NA,"NA",1,NA,"",1196,475049,34594039,NA
+"ieu-a-822","Pancreatic cancer","HG19/GRCh37","public","Disease","Cancer","European","Males and Females","Amundadottir L",521863,3835,2009,NA,"log odds","PanScan1",1,1,NA,1896,1939,19648918,1
